@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Universidades del Estado de México</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    color:white;
+}
+
+/* VIDEO DE FONDO */
+
+#videoFondo{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+}
+
+.capa{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.55);
+    z-index:-1;
+}
+
+/* MENÚ */
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#2e1065;
+    padding:18px;
+    z-index:999;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffd54f;
+}
+
+/* PORTADA */
+
+header{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+}
+
+header h1{
+
+    font-size:60px;
+
+}
+
+header p{
+
+    margin-top:20px;
+
+    font-size:23px;
+
+    max-width:900px;
+
+}
+
+/* SECCIONES */
+
+section{
+
+    width:95%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    margin-bottom:40px;
+
+    background:rgba(255,255,255,.92);
+
+    color:black;
+
+    padding:30px;
+
+    border-radius:20px;
+
+}
+
+h2{
+
+    text-align:center;
+
+    color:#311b92;
+
+    margin-bottom:25px;
+
+}
+
+/* TARJETAS */
+
+.tarjeta{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    margin-top:30px;
+
+    box-shadow:0 0 10px rgba(0,0,0,.3);
+
+}
+
+.contenedor{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.imagen{
+
+    flex:1;
+
+    min-width:320px;
+
+}
+
+.imagen img{
+
+    width:100%;
+
+    border-radius:15px;
+
+}
+
+.mapa{
+
+    flex:1;
+
+    min-width:320px;
+
+}
+
+.mapa iframe{
+
+    width:100%;
+
+    height:300px;
+
+    border:none;
+
+    border-radius:15px;
+
+}
+
+.boton{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    background:#512da8;
+
+    color:white;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+.boton:hover{
+
+    background:#283593;
+
+}
+
+.galeria{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+
+}
+
+.galeria img{
+
+    width:100%;
+
+    border-radius:15px;
+
+}
+
+footer{
+
+    background:#1a237e;
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<video autoplay muted loop id="videoFondo">
+
+<source src="fondo.mp4" type="video/mp4">
+
+</video>
+
+<div class="capa"></div>
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+
+<a href="#universidades">Universidades</a>
+
+<a href="#galeria">Galería</a>
+
+<a href="#videos">Videos</a>
+
+</nav>
+
+<header id="inicio">
+
+<div>
+
+<h1>Universidades del Estado de México</h1>
+
+<p>
+
+En esta página encontrarás información de diez universidades del Estado de México,
+
+incluyendo una breve descripción, programas académicos destacados,
+
+requisitos generales de admisión, ubicación mediante mapa y acceso
+
+a sus sitios oficiales.
+
+</p>
+
+</div>
+
+</header>
+
+<section id="universidades">
+
+<h2>Universidades</h2>
+
+<!-- UAEMEX -->
+
+<div class="tarjeta">
+
+<h3>1. Universidad Autónoma del Estado de México (UAEMéx)</h3>
+
+<p>
+
+La UAEMéx es una institución pública reconocida por su amplia oferta educativa,
+
+investigación y formación profesional en diversas áreas del conocimiento.
+
+</p>
+
+<p><b>Programa destacado:</b> Ingeniería en Computación.</p>
+
+<p><b>Requisitos:</b> Registro, documentación y examen de admisión.</p>
+
+<div class="contenedor">
+
+<div class="imagen">
+
+<img src="img1.jpg">
+
+</div>
+
+<div class="mapa">
+
+<iframe src="https://www.google.com/maps?q=Universidad+Autonoma+del+Estado+de+Mexico+Toluca&output=embed"></iframe>
+
+</div>
+
+</div>
+
+<a class="boton" href="https://www.uaemex.mx" target="_blank">
+
+Sitio Oficial
+
+</a>
+
+</div>
+
+<!-- TESE -->
+
+<div class="tarjeta">
+
+<h3>2. Tecnológico de Estudios Superiores de Ecatepec</h3>
+
+<p>
+
+Institución pública enfocada en la formación de ingenieros y profesionistas
+
+en áreas tecnológicas y administrativas.
+
+</p>
+
+<p><b>Programa destacado:</b> Ingeniería Mecánica.</p>
+
+<p><b>Requisitos:</b> Registro y proceso de admisión.</p>
+
+<div class="contenedor">
+
+<div class="imagen">
+
+<img src="img2.jpg">
+
+</div>
+
+<div class="mapa">
+
+<iframe src="https://www.google.com/maps?q=Tecnologico+de+Estudios+Superiores+de+Ecatepec&output=embed"></iframe>
+
+</div>
+
+</div>
+
+<a class="boton" href="https://www.tese.edu.mx" target="_blank">
+
+Sitio Oficial
+
+</a>
+
+</div>
+<!-- ========================= -->
+<!-- PARTE 2 -->
+<!-- Continúa dentro de <section id="universidades"> -->
+<!-- ========================= -->
+
+<!-- 3. Universidad Tecnológica de Nezahualcóyotl -->
+
+<div class="tarjeta">
+
+<h3>3. Universidad Tecnológica de Nezahualcóyotl (UTN)</h3>
+
+<p>
+Institución pública que ofrece programas enfocados en tecnología,
+ingeniería y desarrollo profesional con un modelo educativo práctico.
+</p>
+
+<p><b>Programa destacado:</b> Ingeniería en Tecnologías de la Información.</p>
+
+<p><b>Requisitos:</b> Registro, certificado de bachillerato y proceso de admisión.</p>
+
+<div class="contenedor">
+
+<div class="imagen">
+<img src="img3.jpg">
+</div>
+
+<div class="mapa">
+<iframe src="https://www.google.com/maps?q=Universidad+Tecnologica+de+Nezahualcoyotl&output=embed"></iframe>
+</div>
+
+</div>
+
+<a class="boton" href="https://www.utn.edu.mx" target="_blank">
+Sitio Oficial
+</a>
+
+</div>
+
+
+<!-- 4. UVM (SIN IMAGEN) -->
+
+<div class="tarjeta">
+
+<h3>4. Universidad del Valle de México (UVM)</h3>
+
+<p>
+Universidad privada con una amplia oferta educativa en áreas de salud,
+ingeniería, negocios, derecho y ciencias sociales.
+</p>
+
+<p><b>Programa destacado:</b> Medicina.</p>
+
+<p><b>Requisitos:</b> Documentación e inscripción institucional.</p>
+
+<div class="mapa">
+
+<iframe src="https://www.google.com/maps?q=Universidad+del+Valle+de+Mexico+Lomas+Verdes&output=embed"></iframe>
+
+</div>
+
+<a class="boton" href="https://uvm.mx" target="_blank">
+Sitio Oficial
+</a>
+
+</div>
+
+
+<!-- 5. Universidad Tecnológica de Tecámac -->
+
+<div class="tarjeta">
+
+<h3>5. Universidad Tecnológica de Tecámac</h3>
+
+<p>
+Institución pública enfocada en carreras tecnológicas e ingenierías
+con programas orientados al sector productivo.
+</p>
+
+<p><b>Programa destacado:</b> Ingeniería Industrial.</p>
+
+<p><b>Requisitos:</b> Registro y documentación oficial.</p>
+
+<div class="contenedor">
+
+<div class="imagen">
+<img src="img5.jpg">
+</div>
+
+<div class="mapa">
+<iframe src="https://www.google.com/maps?q=Universidad+Tecnologica+de+Tecamac&output=embed"></iframe>
+</div>
+
+</div>
+
+<a class="boton" href="https://uttecamac.edu.mx" target="_blank">
+Sitio Oficial
+</a>
+
+</div>
+
+
+<!-- 6. TEST (SIN IMAGEN) -->
+
+<div class="tarjeta">
+
+<h3>6. Tecnológico de Estudios Superiores de Toluca (TEST)</h3>
+
+<p>
+Institución pública dedicada a la formación de profesionistas en ingeniería,
+administración y áreas tecnológicas.
+</p>
+
+<p><b>Programa destacado:</b> Ingeniería en Sistemas Computacionales.</p>
+
+<p><b>Requisitos:</b> Registro y examen de admisión.</p>
+
+<div class="mapa">
+
+<iframe src="https://www.google.com/maps?q=Tecnologico+de+Estudios+Superiores+de+Toluca&output=embed"></iframe>
+
+</div>
+
+<a class="boton" href="https://testoluca.edomex.gob.mx" target="_blank">
+Sitio Oficial
+</a>
+
+</div>
+
+
+<!-- 7. Universidad Mexiquense del Bicentenario -->
+
+<div class="tarjeta">
+
+<h3>7. Universidad Mexiquense del Bicentenario (UMB)</h3>
+
+<p>
+Universidad pública con diversas unidades académicas que ofrece programas
+en ingeniería, administración y ciencias sociales.
+</p>
+
+<p><b>Programa destacado:</b> Ingeniería en Desarrollo de Software.</p>
+
+<p><b>Requisitos:</b> Registro y documentación correspondiente.</p>
+
+<div class="contenedor">
+
+<div class="imagen">
+<img src="img7.jpg">
+</div>
+
+<div class="mapa">
+<iframe src="https://www.google.com/maps?q=Universidad+Mexiquense+del+Bicentenario&output=embed"></iframe>
+</div>
+
+</div>
+
+<a class="boton" href="https://umb.edomex.gob.mx" target="_blank">
+Sitio Oficial
+</a>
+
+</div>
+
+
+<!-- 8. Universidad Estatal del Valle de Toluca -->
+
+<div class="tarjeta">
+
+<h3>8. Universidad Estatal del Valle de Toluca (UNEVT)</h3>
+
+<p>
+Institución pública especializada en áreas de la salud y atención integral,
+con programas innovadores para sus estudiantes.
+</p>
+
+<p><b>Programa destacado:</b> Gerontología.</p>
+
+<p><b>Requisitos:</b> Registro y proceso de admisión.</p>
+
+<div class="contenedor">
+
+<div class="imagen">
+<img src="img8.jpg">
+</div>
+
+<div class="mapa">
+<iframe src="https://www.google.com/maps?q=Universidad+Estatal+del+Valle+de+Toluca&output=embed"></iframe>
+</div>
+
+</div>
+
+<a class="boton" href="https://unevt.edomex.gob.mx" target="_blank">
+Sitio Oficial
+</a>
+
+</div>
+<!-- ========================= -->
+<!-- PARTE 3 -->
+<!-- Pega este código después de la Parte 2 -->
+<!-- ========================= -->
+
+<!-- 9. Universidad ICEL (sin imagen) -->
+
+<div class="tarjeta">
+
+    <h3>9. Universidad ICEL</h3>
+
+    <p>
+        La Universidad ICEL es una institución privada con programas en áreas
+        administrativas, educativas y tecnológicas, ofreciendo modalidades
+        escolarizadas y ejecutivas.
+    </p>
+
+    <p><b>Programa destacado:</b> Administración de Empresas.</p>
+
+    <p><b>Requisitos:</b> Acta de nacimiento, certificado de estudios y proceso de inscripción.</p>
+
+    <div class="mapa">
+        <iframe src="https://www.google.com/maps?q=Universidad+ICEL&output=embed"></iframe>
+    </div>
+
+    <a class="boton" href="https://www.icel.edu.mx" target="_blank">
+        Sitio Oficial
+    </a>
+
+</div>
+
+
+<!-- 10. Universidad Tres Culturas -->
+
+<div class="tarjeta">
+
+    <h3>10. Universidad Tres Culturas (UTC)</h3>
+
+    <p>
+        La Universidad Tres Culturas es una institución privada que ofrece
+        programas académicos en distintas áreas del conocimiento con presencia
+        en varios campus.
+    </p>
+
+    <p><b>Programa destacado:</b> Derecho.</p>
+
+    <p><b>Requisitos:</b> Presentar la documentación solicitada y completar el proceso de inscripción.</p>
+
+    <div class="contenedor">
+
+        <div class="imagen">
+            <img src="img10.jpg" alt="Universidad Tres Culturas">
+        </div>
+
+        <div class="mapa">
+            <iframe src="https://www.google.com/maps?q=Universidad+Tres+Culturas&output=embed"></iframe>
+        </div>
+
+    </div>
+
+    <a class="boton" href="https://utc.mx" target="_blank">
+        Sitio Oficial
+    </a>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- GALERÍA -->
+<!-- ========================= -->
+
+<section id="galeria">
+
+    <h2>Galería</h2>
+
+    <div class="galeria">
+
+        <img src="img1.jpg" alt="UAEMéx">
+        <img src="img2.jpg" alt="TESE">
+        <img src="img3.jpg" alt="UTN">
+        <img src="img5.jpg" alt="UT Tecámac">
+        <img src="img7.jpg" alt="UMB">
+        <img src="img8.jpg" alt="UNEVT">
+        <img src="img10.jpg" alt="UTC">
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- VIDEOS -->
+<!-- ========================= -->
+
+<section id="videos">
+
+    <h2>Video</h2>
+
+    <video controls width="100%" style="border-radius:15px;">
+
+        <source src="video.mp4" type="video/mp4">
+
+        Tu navegador no soporta el elemento de video.
+
+    </video>
+
+</section>
+
+<!-- ========================= -->
+<!-- CONTACTO -->
+<!-- ========================= -->
+
+<section id="contacto">
+
+    <h2>Contacto</h2>
+
+    <p style="text-align:center;font-size:18px;">
+        Proyecto escolar sobre universidades del Estado de México.
+    </p>
+
+</section>
+
+<footer>
+
+    <h3>Universidades del Estado de México</h3>
+
+    <p>
+        Página informativa elaborada con fines educativos para mostrar
+        opciones de educación superior, programas académicos y ubicaciones
+        de diversas instituciones del Estado de México.
+    </p>
+
+</footer>
+
+</body>
+</html>
